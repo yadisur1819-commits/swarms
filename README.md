@@ -83,7 +83,7 @@ $ pip install -r requirements.txt
 ```bash
 $ pip3 install -U "swarms[fast]"
 ```
-
+`swarms[fast]` is the only pip extra for the `swarms` package on PyPI; there are no `swarms[all]`, `[tools]`, `[ui]`, or `[dev]` extras.
 
 ### Using Docker
 
